@@ -134,100 +134,100 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #7355dd; 
-  width: 63.053%;
+  width: 63.113%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 12.489%;
+  width: 12.296%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 6.185%;
+  width: 6.082%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 5.332%;
+  width: 5.248%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
-  width: 4.049%;
+  width: 3.985%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
-  width: 1.416%;
+  width: 1.404%;
 " class="progress-item"></span><span style="
   background-color: #dea584; 
-  width: 1.053%;
+  width: 1.067%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 1.047%;
-" class="progress-item"></span><span style="
-  background-color: #f34b7d; 
-  width: 0.885%;
+  width: 1.060%;
 " class="progress-item"></span><span style="
   background-color: #000; 
-  width: 0.683%;
+  width: 0.911%;
+" class="progress-item"></span><span style="
+  background-color: #f34b7d; 
+  width: 0.888%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 0.627%;
+  width: 0.643%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
-  width: 0.438%;
+  width: 0.537%;
 " class="progress-item"></span><span style="
   background-color: #438eff; 
-  width: 0.384%;
+  width: 0.377%;
 " class="progress-item"></span><span style="
   background-color: #ec915c; 
-  width: 0.358%;
+  width: 0.352%;
 " class="progress-item"></span><span style="
   background-color: #384d54; 
-  width: 0.327%;
+  width: 0.342%;
 " class="progress-item"></span><span style="
   background-color: #00ADD8; 
-  width: 0.326%;
+  width: 0.320%;
 " class="progress-item"></span><span style="
   background-color: #A97BFF; 
-  width: 0.305%;
+  width: 0.300%;
 " class="progress-item"></span><span style="
   background-color: #4f87c4; 
-  width: 0.228%;
+  width: 0.246%;
 " class="progress-item"></span><span style="
   background-color: #4F5D95; 
-  width: 0.157%;
+  width: 0.155%;
 " class="progress-item"></span><span style="
   background-color: #db5855; 
-  width: 0.109%;
+  width: 0.107%;
 " class="progress-item"></span><span style="
   background-color: #40E0D0; 
-  width: 0.066%;
+  width: 0.065%;
 " class="progress-item"></span><span style="
   background-color: #DA3434; 
   width: 0.050%;
 " class="progress-item"></span><span style="
+  background-color: #8847B9; 
+  width: 0.039%;
+" class="progress-item"></span><span style="
   background-color: #701516; 
-  width: 0.045%;
+  width: 0.037%;
 " class="progress-item"></span><span style="
   background-color: #B83998; 
   width: 0.036%;
 " class="progress-item"></span><span style="
   background-color: #c22d40; 
-  width: 0.036%;
-" class="progress-item"></span><span style="
-  background-color: #00B4AB; 
   width: 0.035%;
 " class="progress-item"></span><span style="
+  background-color: #00B4AB; 
+  width: 0.034%;
+" class="progress-item"></span><span style="
   background-color: #427819; 
-  width: 0.034%;
-" class="progress-item"></span><span style="
-  background-color: #ff4c1f; 
-  width: 0.034%;
-" class="progress-item"></span><span style="
-  background-color: #C1F12E; 
   width: 0.033%;
 " class="progress-item"></span><span style="
-  background-color: #8847B9; 
-  width: 0.030%;
+  background-color: #ff4c1f; 
+  width: 0.033%;
+" class="progress-item"></span><span style="
+  background-color: #C1F12E; 
+  width: 0.032%;
 " class="progress-item"></span><span style="
   background-color: #b845fc; 
   width: 0.024%;
 " class="progress-item"></span><span style="
   background-color: #0298c3; 
-  width: 0.023%;
+  width: 0.022%;
 " class="progress-item"></span><span style="
   background-color: #6E4C13; 
   width: 0.017%;
@@ -242,10 +242,16 @@ div.ellipsis {
   width: 0.012%;
 " class="progress-item"></span><span style="
   background-color: #ba595e; 
-  width: 0.009%;
+  width: 0.008%;
 " class="progress-item"></span><span style="
   background-color: #5e5086; 
   width: 0.008%;
+" class="progress-item"></span><span style="
+  background-color: #60AFFE; 
+  width: 0.007%;
+" class="progress-item"></span><span style="
+  background-color: #012456; 
+  width: 0.007%;
 " class="progress-item"></span><span style="
   background-color: #355570; 
   width: 0.007%;
@@ -256,7 +262,10 @@ div.ellipsis {
   background-color: #00A2FF; 
   width: 0.003%;
 " class="progress-item"></span><span style="
-  background-color: #012456; 
+  background-color: #007eff; 
+  width: 0.003%;
+" class="progress-item"></span><span style="
+  background-color: #4A3665; 
   width: 0.003%;
 " class="progress-item"></span><span style="
   background-color: #aace60; 
@@ -274,10 +283,10 @@ div.ellipsis {
   background-color: #148AA8; 
   width: 0.001%;
 " class="progress-item"></span><span style="
-  background-color: #a91e50; 
-  width: 0.001%;
-" class="progress-item"></span><span style="
   background-color: #89421e; 
+  width: 0.000%;
+" class="progress-item"></span><span style="
+  background-color: #a91e50; 
   width: 0.000%;
 " class="progress-item"></span><span style="
   background-color: #66D0DD; 
@@ -290,6 +299,9 @@ div.ellipsis {
   width: 0.000%;
 " class="progress-item"></span><span style="
   background-color: #00ADD8; 
+  width: 0.000%;
+" class="progress-item"></span><span style="
+  background-color: #a86454; 
   width: 0.000%;
 " class="progress-item"></span><span style="
   background-color: #6a40fd; 
@@ -320,7 +332,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C#</span>
-  <span class="percent">63.05%</span>
+  <span class="percent">63.11%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -336,7 +348,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">JavaScript</span>
-  <span class="percent">12.49%</span>
+  <span class="percent">12.30%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -352,7 +364,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">TypeScript</span>
-  <span class="percent">6.18%</span>
+  <span class="percent">6.08%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -368,7 +380,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">HTML</span>
-  <span class="percent">5.33%</span>
+  <span class="percent">5.25%</span>
 </li>
 <li style="animation-delay: 750ms;">
   <svg 
@@ -384,7 +396,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">CSS</span>
-  <span class="percent">4.05%</span>
+  <span class="percent">3.99%</span>
 </li>
 <li style="animation-delay: 900ms;">
   <svg 
@@ -400,7 +412,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Java</span>
-  <span class="percent">1.42%</span>
+  <span class="percent">1.40%</span>
 </li>
 <li style="animation-delay: 1050ms;">
   <svg 
@@ -416,7 +428,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Rust</span>
-  <span class="percent">1.05%</span>
+  <span class="percent">1.07%</span>
 </li>
 <li style="animation-delay: 1200ms;">
   <svg 
@@ -432,25 +444,9 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Python</span>
-  <span class="percent">1.05%</span>
+  <span class="percent">1.06%</span>
 </li>
 <li style="animation-delay: 1350ms;">
-  <svg 
-      xmlns="http://www.w3.org/2000/svg" 
-      class="octicon"
-      style="fill: #f34b7d;" 
-      viewBox="0 0 16 16" 
-      version="1.1" 
-      width="16" 
-      height="16"
-  ><path 
-      fill-rule="evenodd" 
-      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
-  ></path></svg>
-  <span class="lang">C++</span>
-  <span class="percent">0.88%</span>
-</li>
-<li style="animation-delay: 1500ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -464,7 +460,23 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">COBOL</span>
-  <span class="percent">0.68%</span>
+  <span class="percent">0.91%</span>
+</li>
+<li style="animation-delay: 1500ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
+      style="fill: #f34b7d;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">C++</span>
+  <span class="percent">0.89%</span>
 </li>
 <li style="animation-delay: 1650ms;">
   <svg 
@@ -480,7 +492,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Shell</span>
-  <span class="percent">0.63%</span>
+  <span class="percent">0.64%</span>
 </li>
 <li style="animation-delay: 1800ms;">
   <svg 
@@ -496,7 +508,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C</span>
-  <span class="percent">0.44%</span>
+  <span class="percent">0.54%</span>
 </li>
 <li style="animation-delay: 1950ms;">
   <svg 
@@ -528,7 +540,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Zig</span>
-  <span class="percent">0.36%</span>
+  <span class="percent">0.35%</span>
 </li>
 <li style="animation-delay: 2250ms;">
   <svg 
@@ -544,7 +556,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Dockerfile</span>
-  <span class="percent">0.33%</span>
+  <span class="percent">0.34%</span>
 </li>
 <li style="animation-delay: 2400ms;">
   <svg 
@@ -560,7 +572,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Go</span>
-  <span class="percent">0.33%</span>
+  <span class="percent">0.32%</span>
 </li>
 <li style="animation-delay: 2550ms;">
   <svg 
@@ -592,7 +604,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">V</span>
-  <span class="percent">0.23%</span>
+  <span class="percent">0.25%</span>
 </li>
 <li style="animation-delay: 2850ms;">
   <svg 
@@ -608,7 +620,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">PHP</span>
-  <span class="percent">0.16%</span>
+  <span class="percent">0.15%</span>
 </li>
 <li style="animation-delay: 3000ms;">
   <svg 
@@ -640,7 +652,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Goose</span>
-  <span class="percent">0.07%</span>
+  <span class="percent">0.06%</span>
 </li>
 <li style="animation-delay: 3300ms;">
   <svg 
@@ -662,6 +674,22 @@ div.ellipsis {
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
+      style="fill: #8847B9;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">Elixir</span>
+  <span class="percent">0.04%</span>
+</li>
+<li style="animation-delay: 3600ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
       style="fill: #701516;" 
       viewBox="0 0 16 16" 
       version="1.1" 
@@ -674,7 +702,7 @@ div.ellipsis {
   <span class="lang">Ruby</span>
   <span class="percent">0.04%</span>
 </li>
-<li style="animation-delay: 3600ms;">
+<li style="animation-delay: 3750ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -690,7 +718,7 @@ div.ellipsis {
   <span class="lang">Erlang</span>
   <span class="percent">0.04%</span>
 </li>
-<li style="animation-delay: 3750ms;">
+<li style="animation-delay: 3900ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -706,7 +734,7 @@ div.ellipsis {
   <span class="lang">Scala</span>
   <span class="percent">0.04%</span>
 </li>
-<li style="animation-delay: 3900ms;">
+<li style="animation-delay: 4050ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -722,7 +750,7 @@ div.ellipsis {
   <span class="lang">Dart</span>
   <span class="percent">0.03%</span>
 </li>
-<li style="animation-delay: 4050ms;">
+<li style="animation-delay: 4200ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -738,7 +766,7 @@ div.ellipsis {
   <span class="lang">Makefile</span>
   <span class="percent">0.03%</span>
 </li>
-<li style="animation-delay: 4200ms;">
+<li style="animation-delay: 4350ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -754,7 +782,7 @@ div.ellipsis {
   <span class="lang">Mojo</span>
   <span class="percent">0.03%</span>
 </li>
-<li style="animation-delay: 4350ms;">
+<li style="animation-delay: 4500ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -768,22 +796,6 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Batchfile</span>
-  <span class="percent">0.03%</span>
-</li>
-<li style="animation-delay: 4500ms;">
-  <svg 
-      xmlns="http://www.w3.org/2000/svg" 
-      class="octicon"
-      style="fill: #8847B9;" 
-      viewBox="0 0 16 16" 
-      version="1.1" 
-      width="16" 
-      height="16"
-  ><path 
-      fill-rule="evenodd" 
-      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
-  ></path></svg>
-  <span class="lang">Elixir</span>
   <span class="percent">0.03%</span>
 </li>
 <li style="animation-delay: 4650ms;">
@@ -918,6 +930,38 @@ div.ellipsis {
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
+      style="fill: #60AFFE;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">Odin</span>
+  <span class="percent">0.01%</span>
+</li>
+<li style="animation-delay: 6000ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
+      style="fill: #012456;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">PowerShell</span>
+  <span class="percent">0.01%</span>
+</li>
+<li style="animation-delay: 6150ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
       style="fill: #355570;" 
       viewBox="0 0 16 16" 
       version="1.1" 
@@ -930,7 +974,7 @@ div.ellipsis {
   <span class="lang">GDScript</span>
   <span class="percent">0.01%</span>
 </li>
-<li style="animation-delay: 6000ms;">
+<li style="animation-delay: 6300ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -946,7 +990,7 @@ div.ellipsis {
   <span class="lang">Lua</span>
   <span class="percent">0.01%</span>
 </li>
-<li style="animation-delay: 6150ms;">
+<li style="animation-delay: 6450ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -962,11 +1006,11 @@ div.ellipsis {
   <span class="lang">Luau</span>
   <span class="percent">0.00%</span>
 </li>
-<li style="animation-delay: 6300ms;">
+<li style="animation-delay: 6600ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
-      style="fill: #012456;" 
+      style="fill: #007eff;" 
       viewBox="0 0 16 16" 
       version="1.1" 
       width="16" 
@@ -975,10 +1019,26 @@ div.ellipsis {
       fill-rule="evenodd" 
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
-  <span class="lang">PowerShell</span>
+  <span class="lang">Slash</span>
   <span class="percent">0.00%</span>
 </li>
-<li style="animation-delay: 6450ms;">
+<li style="animation-delay: 6750ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
+      style="fill: #4A3665;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">TypeSpec</span>
+  <span class="percent">0.00%</span>
+</li>
+<li style="animation-delay: 6900ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -994,7 +1054,7 @@ div.ellipsis {
   <span class="lang">HLSL</span>
   <span class="percent">0.00%</span>
 </li>
-<li style="animation-delay: 6600ms;">
+<li style="animation-delay: 7050ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -1010,7 +1070,7 @@ div.ellipsis {
   <span class="lang">Handlebars</span>
   <span class="percent">0.00%</span>
 </li>
-<li style="animation-delay: 6750ms;">
+<li style="animation-delay: 7200ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -1026,7 +1086,7 @@ div.ellipsis {
   <span class="lang">TeX</span>
   <span class="percent">0.00%</span>
 </li>
-<li style="animation-delay: 6900ms;">
+<li style="animation-delay: 7350ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -1042,7 +1102,7 @@ div.ellipsis {
   <span class="lang">ASP.NET</span>
   <span class="percent">0.00%</span>
 </li>
-<li style="animation-delay: 7050ms;">
+<li style="animation-delay: 7500ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -1058,23 +1118,7 @@ div.ellipsis {
   <span class="lang">VCL</span>
   <span class="percent">0.00%</span>
 </li>
-<li style="animation-delay: 7200ms;">
-  <svg 
-      xmlns="http://www.w3.org/2000/svg" 
-      class="octicon"
-      style="fill: #a91e50;" 
-      viewBox="0 0 16 16" 
-      version="1.1" 
-      width="16" 
-      height="16"
-  ><path 
-      fill-rule="evenodd" 
-      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
-  ></path></svg>
-  <span class="lang">EJS</span>
-  <span class="percent">0.00%</span>
-</li>
-<li style="animation-delay: 7350ms;">
+<li style="animation-delay: 7650ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -1090,7 +1134,23 @@ div.ellipsis {
   <span class="lang">Dune</span>
   <span class="percent">0.00%</span>
 </li>
-<li style="animation-delay: 7500ms;">
+<li style="animation-delay: 7800ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
+      style="fill: #a91e50;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">EJS</span>
+  <span class="percent">0.00%</span>
+</li>
+<li style="animation-delay: 7950ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -1106,7 +1166,7 @@ div.ellipsis {
   <span class="lang">templ</span>
   <span class="percent">0.00%</span>
 </li>
-<li style="animation-delay: 7650ms;">
+<li style="animation-delay: 8100ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -1122,7 +1182,7 @@ div.ellipsis {
   <span class="lang">Hack</span>
   <span class="percent">0.00%</span>
 </li>
-<li style="animation-delay: 7800ms;">
+<li style="animation-delay: 8250ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -1138,7 +1198,7 @@ div.ellipsis {
   <span class="lang">Twig</span>
   <span class="percent">0.00%</span>
 </li>
-<li style="animation-delay: 7950ms;">
+<li style="animation-delay: 8400ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -1154,7 +1214,23 @@ div.ellipsis {
   <span class="lang">Go Template</span>
   <span class="percent">0.00%</span>
 </li>
-<li style="animation-delay: 8100ms;">
+<li style="animation-delay: 8550ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
+      style="fill: #a86454;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">Pug</span>
+  <span class="percent">0.00%</span>
+</li>
+<li style="animation-delay: 8700ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -1170,7 +1246,7 @@ div.ellipsis {
   <span class="lang">ASP</span>
   <span class="percent">0.00%</span>
 </li>
-<li style="animation-delay: 8250ms;">
+<li style="animation-delay: 8850ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -1186,7 +1262,7 @@ div.ellipsis {
   <span class="lang">Smalltalk</span>
   <span class="percent">0.00%</span>
 </li>
-<li style="animation-delay: 8400ms;">
+<li style="animation-delay: 9000ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
